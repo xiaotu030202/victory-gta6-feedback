@@ -1,0 +1,422 @@
+# console=series-x build=release switches: VICTORY_ALLOCATOR_TRIM=1 VICTORY_AMBIENT=0.8 VICTORY_AMBIENT_AIR=1.5 VICTORY_AMBIENT_SPECULAR=1 VICTORY_BUDGET_PACK=1 VICTORY_CARD_AWAKE=1 VICTORY_CARD_BUFFERS_MIN_KB=64 VICTORY_CARD_REHASH_RUNS=1 VICTORY_CARD_STEPS=2 VICTORY_DLSS=1 VICTORY_DLSS_MODE=quality VICTORY_EARLY_DEPTH=1 VICTORY_FRAME_INTERVAL_US=1000 VICTORY_HEAP_SYNC_AT_SUBMIT=1 VICTORY_HEAP_SYNC_FIRST=1 VICTORY_HELPER_PRIORITY=1 VICTORY_INDIRECT_BATCH=2 VICTORY_INDIRECT_WINDOW=1 VICTORY_JOIN_COPIES=1 VICTORY_JOIN_PARTS=8 VICTORY_LEAVE_OUT=02384a60fda6f2d0,731a39171b568298 VICTORY_LEVELS_ON_DEMAND=0 VICTORY_MAP_THREADS=1 VICTORY_MENU_ARGS=play 'D:\gta6\gta\GTA6.Xbox.v1.0.2.1-CYBERLEEK.part01\GTA6.Xbox.v1.0.2.1-CYBERLEEK\game_scarlett_master.exe' --res '1440' --dlss 'quality' --fg-type 'auto' --fps 1000 VICTORY_MENU_CONSOLE=series-x VICTORY_MENU_DLSS=quality VICTORY_MENU_FG_TYPE=auto VICTORY_MENU_FILE=D:\gta6\gta\GTA6.Xbox.v1.0.2.1-CYBERLEEK.part01\victory\victory-settings.txt VICTORY_MENU_FPS=1000 VICTORY_MENU_FRAMEGEN=0 VICTORY_MENU_PLAY=D:\gta6\gta\GTA6.Xbox.v1.0.2.1-CYBERLEEK.part01\GTA6.Xbox.v1.0.2.1-CYBERLEEK\victory.exe VICTORY_MENU_RES=1440 VICTORY_MENU_S_RES=720 VICTORY_NATIVE_1440P=1 VICTORY_PASSES_HOT=1 VICTORY_PIPELINE_BOOK=1 VICTORY_POOL_SMALL=0 VICTORY_PRELUDE_UPLOADS=1 VICTORY_QUEUE_HOST_TEXTURES=0 VICTORY_RELAY=2 VICTORY_RELAY_COPY=1 VICTORY_RIPE_BLOCKS=0 VICTORY_SHOW_AFTER=1 VICTORY_SHOW_NEW_LATER=1 VICTORY_SLOT_EVICT=1 VICTORY_SOFT_VIEWS=copies VICTORY_SPANS_QUICK=1 VICTORY_STREAMLINE_DIR=D:\gta6\gta\GTA6.Xbox.v1.0.2.1-CYBERLEEK.part01\victory\nvidia-sdk\Streamline\bin\x64 VICTORY_SYNC_FINE=1 VICTORY_SYNC_IN_PLACE=1 VICTORY_TABLED_REREAD=1 VICTORY_TEXSPK_PASS_MS=8 VICTORY_TEXTURE_CATCHUP=0 VICTORY_TEXTURE_NO_WAIT=1 VICTORY_TEXTURE_POOL=1 VICTORY_TEXTURE_STAGE_MS=16 VICTORY_THIN=1 VICTORY_UPLOAD_AHEAD=1 VICTORY_WC_NO_BACK=1 VICTORY_WC_NO_BACK_MIN_KB=1024 VICTORY_WIDE_BACK=1
+2026-11-28T07:31:43.642722Z  INFO victory_gpu::streamline: Streamline: DLSS Super Resolution is supported on this GPU requirements="OS 10.0.22631 (needs 10.0.0), driver 621.40.0 (needs 512.15.0)"
+2026-11-28T07:31:43.642811Z  INFO victory_gpu::streamline: Streamline loaded (manual hooking, no downloads) library=D:\gta6\gta\GTA6.Xbox.v1.0.2.1-CYBERLEEK.part01\victory\nvidia-sdk\Streamline\bin\x64\sl.interposer.dll sdk="2.14.16" adapter="NVIDIA GeForce RTX 5070 Ti" dlss=true framegen=false mode="quality" preset=0
+2026-11-28T07:31:43.788014Z  INFO victory_loader::tls: static TLS redirected index=25 patched=53246
+2026-11-28T07:31:43.788089Z  INFO victory_loader::windows: image mapped base=0x7ffaabbe0000 preferred=0x140000000 path=D:\gta6\gta\GTA6.Xbox.v1.0.2.1-CYBERLEEK.part01\victory\cache\images/native-1440p-upscaler-quality-sdr\victory-image-b99f876b74d4a77f.dll
+2026-11-28T07:31:43.793793Z  INFO victory_hle::modules::files: virtual drive drive=G root=D:\gta6\gta\GTA6.Xbox.v1.0.2.1-CYBERLEEK.part01\GTA6.Xbox.v1.0.2.1-CYBERLEEK hides_host_drive=false
+2026-11-28T07:31:43.794094Z  INFO victory_hle::modules::files: virtual drive drive=T root=D:\gta6\gta\GTA6.Xbox.v1.0.2.1-CYBERLEEK.part01\victory\data\7952987A/temp hides_host_drive=false
+2026-11-28T07:31:43.795812Z  INFO victory_loader::windows: image mapped base=0x7ffb7e980000 preferred=0x180000000 path=D:\gta6\gta\GTA6.Xbox.v1.0.2.1-CYBERLEEK.part01\victory\cache\images/native-1440p-upscaler-quality-sdr\victory-image-2d3fbea0ca5034e7.dll
+2026-11-28T07:31:43.796547Z  INFO victory_loader::windows: image mapped base=0x7ffb8d020000 preferred=0x180000000 path=D:\gta6\gta\GTA6.Xbox.v1.0.2.1-CYBERLEEK.part01\victory\cache\images/native-1440p-upscaler-quality-sdr\victory-image-f2a1938cf34f2ba6.dll
+2026-11-28T07:31:43.798152Z  INFO victory_loader::windows: image mapped base=0x7ffb46ca0000 preferred=0x180000000 path=D:\gta6\gta\GTA6.Xbox.v1.0.2.1-CYBERLEEK.part01\victory\cache\images/native-1440p-upscaler-quality-sdr\victory-image-45d7eba75627fecc.dll
+2026-11-28T07:31:43.799115Z  INFO victory_loader::windows: image mapped base=0x7ffb820b0000 preferred=0x180000000 path=D:\gta6\gta\GTA6.Xbox.v1.0.2.1-CYBERLEEK.part01\victory\cache\images/native-1440p-upscaler-quality-sdr\victory-image-cb71456919aada87.dll
+2026-11-28T07:31:43.799498Z  INFO victory_loader::windows: imports bound hle=9 host=48 missing=0
+2026-11-28T07:31:43.799603Z  INFO victory_loader::windows: imports bound hle=4 host=18 missing=0
+2026-11-28T07:31:43.800326Z  INFO victory_loader::windows: imports bound hle=27 host=171 missing=0
+2026-11-28T07:31:43.800992Z  INFO victory_loader::windows: imports bound hle=7 host=53 missing=0
+2026-11-28T07:31:43.802109Z  INFO victory_hle::modules::fidelityfx: FidelityFX: the title's import goes through ours (DLSS / frame generation) name="ffxCreateContext" original=0x7ffb8d021170
+2026-11-28T07:31:43.802150Z  INFO victory_hle::modules::fidelityfx: FidelityFX: the title's import goes through ours (DLSS / frame generation) name="ffxDestroyContext" original=0x7ffb8d021290
+2026-11-28T07:31:43.802189Z  INFO victory_hle::modules::fidelityfx: FidelityFX: the title's import goes through ours (DLSS / frame generation) name="ffxDispatch" original=0x7ffb8d021520
+2026-11-28T07:31:43.802227Z  INFO victory_hle::modules::fidelityfx: FidelityFX: the title's import goes through ours (DLSS / frame generation) name="ffxQuery" original=0x7ffb8d021420
+2026-11-28T07:31:43.803091Z  INFO victory_loader::windows: imports bound hle=98 host=421 missing=0
+2026-11-28T07:31:43.803210Z  INFO victory_hle::runtime: the process runs above normal priority (VICTORY_PROCESS_PRIORITY=normal: not) set=true
+2026-11-28T07:31:43.803598Z  INFO victory_gpu::device: graphics virtual memory flags=0 page_table_pages=4 preserved_bytes=0
+2026-11-28T07:31:43.803687Z  INFO victory_hle::modules::xmem: title memory asked for as protection 0x4, kind 0x42000, flags 0x21: 1 times, 24576 MB, last 0x100000000+0x600000000
+2026-11-28T07:31:43.804176Z  INFO victory_hle::modules::xmem: title memory asked for as protection 0x801, kind 0x42000, flags 0x3: 1 times, 24576 MB, last 0x700000000+0x600000000
+2026-11-28T07:31:43.804394Z  INFO victory_hle::modules::xmem: title memory asked for as protection 0x22004, kind 0x203000, flags 0x183: 1 times, 1172 MB, last 0xd00000000+0x49400000
+2026-11-28T07:31:43.804606Z  INFO victory_hle::modules::xmem: title memory asked for as protection 0x2404, kind 0x203000, flags 0x283: 1 times, 2199 MB, last 0xd49400000+0x89700000
+2026-11-28T07:31:43.805209Z  INFO victory_hle::modules::xmem: title memory asked for as protection 0x22004, kind 0x203000, flags 0x183: 2 times, 1735 MB, last 0xdd2c00000+0x23300000
+2026-11-28T07:31:43.805423Z  INFO victory_hle::modules::xmem: title memory asked for as protection 0x4, kind 0x203000, flags 0x181: 1 times, 20 MB, last 0xe1b400000+0x1400000
+2026-11-28T07:31:43.837357Z  INFO victory_hle::modules::kernel: loaded as a pseudo module dll="xgameruntime.dll"
+2026-11-28T07:31:43.837751Z  INFO victory_hle::modules::xgameruntime: InitializeApiImplEx2 version=109083579393810 build=112098646433501 flags=2 options=0x0
+2026-11-28T07:31:43.838061Z  INFO victory_hle::modules::kernel: the title's arguments args=[]
+2026-11-28T07:31:43.838598Z  INFO victory_hle::modules::kernel: loaded as a pseudo module dll="rpcrt4.dll"
+2026-11-28T07:31:43.849269Z  INFO victory_hle::modules::gameinput: GameInputCreate
+2026-11-28T07:31:43.849677Z  INFO victory_hle::modules::gameinput: input device device=4 connected=true
+2026-11-28T07:31:43.850037Z  INFO victory_hle::modules::gameinput: input device device=5 connected=true
+2026-11-28T07:31:43.850297Z  INFO victory_hle::modules::gameinput: input device callback kind=0x40000 enumeration=2 devices=1
+2026-11-28T07:31:43.850520Z  INFO victory_hle::modules::dstorage: dstorage: staging buffer size size=33554432 floor=268435456
+2026-11-28T07:31:43.850749Z  INFO victory_hle::modules::dstorage: dstorage: workers (VICTORY_DSTORAGE_WORKERS, VICTORY_DSTORAGE_PRIORITY) workers=16 priority=-1
+2026-11-28T07:31:43.850975Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\appdata0.rpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:43.851237Z  INFO victory_hle::modules::dstorage: dstorage: how files are read (VICTORY_DSTORAGE_IO) io=Handles
+2026-11-28T07:31:43.852233Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\common.rpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:43.853023Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\movies.rpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:43.853666Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\shaders.rpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:43.854256Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\anim.rpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:43.854835Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\data.rpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:43.855666Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\levels.rpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:43.863654Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\navmeshes.rpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:43.864042Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\packs.rpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:43.864621Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\textures.rpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:43.865005Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\audio.rpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:43.865391Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\script.rpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:43.865777Z  INFO victory_hle::modules::files: virtual drive drive=Z root=D:\gta6\gta\GTA6.Xbox.v1.0.2.1-CYBERLEEK.part01\victory\data\7952987A/storage
+2026-11-28T07:31:43.906431Z  INFO victory_hle::modules::display: HDR mode: disabled (SDR presentation) preference=0
+2026-11-28T07:31:43.908820Z  INFO victory_hle::modules::lifecycle: title window fitted to the screen width=2560 height=1440 to=(1962, 1104) limit=None
+2026-11-28T07:31:43.926112Z  INFO victory_gpu::device: D3D12.X device version=0x20004
+2026-11-28T07:31:43.926561Z  INFO victory_hle::modules::xmem: title memory asked for as protection 0x42404, kind 0x203000, flags 0x283: 1 times, 0 MB, last 0xdd2b00000+0x10000
+2026-11-28T07:31:44.145633Z  INFO victory_gpu::host: host device on the card the monitor is on, else the one with the most memory of its own (VICTORY_ADAPTER names another) adapter=NVIDIA GeForce RTX 5070 Ti own_memory_mb=15995
+2026-11-28T07:31:44.145969Z  INFO victory_gpu::tdr: GPU timeout detection (TdrLevel, TdrDelay, TdrDdiDelay) level=default delay=default ddi_delay=default
+2026-11-28T07:31:44.146303Z  INFO victory_gpu::pipeline::samplers: static samplers made in the order of the cache's list samplers=6
+2026-11-28T07:31:44.146517Z  INFO victory_gpu::host: host wave lanes min=32 max=32
+2026-11-28T07:31:44.146740Z  INFO victory_gpu::host: host shader model model=6.6 runtime=Some("C:\\Windows\\SYSTEM32\\D3D12Core.dll")
+2026-11-28T07:31:45.611666Z  INFO victory_gpu::streamline: Streamline: DLSS Super Resolution loaded streamline=2.14.16 ngx=310.9.16
+2026-11-28T07:31:45.637941Z  INFO victory_gpu::host: host D3D12 device ready
+2026-11-28T07:31:45.639086Z  INFO victory_gpu::queue::behind: submissions are prepared and sent by a thread of ours, not by the thread that submits (VICTORY_ASYNC_SUBMIT=1) frames=1 runs=64
+2026-11-28T07:31:45.639325Z  INFO victory_gpu::list::thin: list calls are written down and translated by threads of ours (VICTORY_THIN=1) threads=8
+2026-11-28T07:31:45.640087Z  INFO victory_hle::modules::display: HDR mode: disabled (SDR presentation) preference=0
+2026-11-28T07:31:45.640473Z  INFO victory_gpu::dxgi: display refresh rates reported to the title rates=[60]
+2026-11-28T07:31:45.640946Z  INFO victory_gpu::dxgi: display mode reported to the title width=2560 height=1440
+2026-11-28T07:31:45.641216Z  INFO victory_gpu::frame: VICTORY_FRAME_INTERVAL_US: frame interval overridden interval=1ms
+2026-11-28T07:31:45.641498Z  INFO victory_gpu::frame: frame interval interval=1ms title=33.333ms period=3 flags=0
+2026-11-28T07:31:45.641864Z  INFO victory_hle::modules::xmem: title memory asked for as protection 0x1, kind 0x42000, flags 0x7: 1 times, 185 MB, last 0x5340000+0xb900000
+2026-11-28T07:31:45.642144Z  INFO victory_hle::modules::xmem: title views are kept in the books alone until the title's CPU touches them (VICTORY_SOFT_VIEWS) pool=false copies=true line=true
+2026-11-28T07:31:45.646980Z  INFO victory_hle::modules::xmem: xmem allocation hooks found=true
+2026-11-28T07:31:45.675899Z  INFO victory_gpu::pipeline::known: title pipelines known from earlier runs pipelines=60672 shaders=8628
+2026-11-28T07:31:45.676191Z  INFO victory_gpu::pipeline::library: title pipelines to start early pipelines=17
+2026-11-28T07:31:45.684110Z  INFO victory_hle::modules::xmem: title memory asked for as protection 0x2004, kind 0x42000, flags 0x23: 1 times, 6236 MB, last 0x1d00000000+0x185c00000
+2026-11-28T07:31:45.726782Z  INFO victory_gpu::pipeline::make: pipeline workers workers=8
+2026-11-28T07:31:45.727225Z  INFO victory_hle::modules::dstorage: dstorage: status array capacity=1 name="fiDeviceDirectStorage" iid="cd66d752-2786-44f7-9070-e2a6fdad3f1b"
+2026-11-28T07:31:45.727550Z  INFO victory_hle::modules::dstorage: dstorage: queue source=0 capacity=4159 priority=2 name="fiDeviceDirectStorage" unknown=1 iid="3c02cb0c-c050-4195-99a1-a1ce94ba33c5"
+2026-11-28T07:31:45.727922Z  INFO victory_gpu::descriptor::host: host view heaps hold 1000000 views; view indices are clamped to the null slot at the end from the first shader on views=1000000 raw_twins=false
+2026-11-28T07:31:45.728151Z  INFO victory_hle::modules::dstorage: dstorage: status array capacity=1 name="fiDeviceDirectStorage" iid="cd66d752-2786-44f7-9070-e2a6fdad3f1b"
+2026-11-28T07:31:45.728449Z  INFO victory_gpu::shader_cache: VICTORY_EARLY_DEPTH=1: pixel programs whose console code tests depth before them get the host's early depth-stencil test
+2026-11-28T07:31:45.728716Z  INFO victory_hle::modules::dstorage: dstorage: queue source=0 capacity=4159 priority=2 name="fiDeviceDirectStorage" unknown=1 iid="3c02cb0c-c050-4195-99a1-a1ce94ba33c5"
+2026-11-28T07:31:45.728937Z  INFO victory_gpu::pipeline: shader translated stage="vertex" hash=dfafaf385b2f94e8 user_data=0 samplers=0
+2026-11-28T07:31:45.729165Z  INFO victory_hle::modules::dstorage: dstorage: status array capacity=1 name="fiDeviceDirectStorage" iid="cd66d752-2786-44f7-9070-e2a6fdad3f1b"
+2026-11-28T07:31:45.729384Z  INFO victory_gpu::pipeline: shader translated stage="pixel" hash=06295fb1d1aefb78 user_data=0 samplers=0
+2026-11-28T07:31:45.729614Z  INFO victory_hle::modules::dstorage: dstorage: queue source=0 capacity=4159 priority=2 name="fiDeviceDirectStorage" unknown=1 iid="3c02cb0c-c050-4195-99a1-a1ce94ba33c5"
+2026-11-28T07:31:45.729840Z  INFO victory_gpu::pipeline::library: host pipeline library loaded bytes=132428 mapped=true
+2026-11-28T07:31:45.730058Z  INFO victory_hle::modules::dstorage: dstorage: status array capacity=1 name="fiDeviceDirectStorage" iid="cd66d752-2786-44f7-9070-e2a6fdad3f1b"
+2026-11-28T07:31:45.730289Z  INFO victory_hle::modules::dstorage: dstorage: queue source=0 capacity=4159 priority=2 name="fiDeviceDirectStorage" unknown=1 iid="3c02cb0c-c050-4195-99a1-a1ce94ba33c5"
+2026-11-28T07:31:45.730570Z  INFO victory_hle::modules::dstorage: dstorage: status array capacity=1 name="fiDeviceDirectStorage" iid="cd66d752-2786-44f7-9070-e2a6fdad3f1b"
+2026-11-28T07:31:45.730934Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[vertex dfafaf385b2f94e8, pixel 06295fb1d1aefb78]
+2026-11-28T07:31:45.731161Z  INFO victory_hle::modules::dstorage: dstorage: queue source=0 capacity=4159 priority=2 name="fiDeviceDirectStorage" unknown=1 iid="3c02cb0c-c050-4195-99a1-a1ce94ba33c5"
+2026-11-28T07:31:45.731386Z  INFO victory_hle::modules::dstorage: dstorage: status array capacity=1 name="fiDeviceDirectStorage" iid="cd66d752-2786-44f7-9070-e2a6fdad3f1b"
+2026-11-28T07:31:45.731607Z  INFO victory_hle::modules::dstorage: dstorage: queue source=0 capacity=4159 priority=2 name="fiDeviceDirectStorage" unknown=1 iid="3c02cb0c-c050-4195-99a1-a1ce94ba33c5"
+2026-11-28T07:31:45.731822Z  INFO victory_hle::modules::dstorage: dstorage: status array capacity=1 name="fiDeviceDirectStorage" iid="cd66d752-2786-44f7-9070-e2a6fdad3f1b"
+2026-11-28T07:31:45.732043Z  INFO victory_hle::modules::dstorage: dstorage: queue source=0 capacity=4159 priority=2 name="fiDeviceDirectStorage" unknown=1 iid="3c02cb0c-c050-4195-99a1-a1ce94ba33c5"
+2026-11-28T07:31:45.732258Z  INFO victory_hle::modules::dstorage: dstorage: status array capacity=1 name="fiDeviceDirectStorage" iid="cd66d752-2786-44f7-9070-e2a6fdad3f1b"
+2026-11-28T07:31:45.732577Z  INFO victory_hle::modules::dstorage: dstorage: queue source=0 capacity=4159 priority=2 name="fiDeviceDirectStorage" unknown=1 iid="3c02cb0c-c050-4195-99a1-a1ce94ba33c5"
+2026-11-28T07:31:45.732794Z  INFO victory_hle::modules::dstorage: dstorage: status array capacity=1 name="fiDeviceDirectStorage" iid="cd66d752-2786-44f7-9070-e2a6fdad3f1b"
+2026-11-28T07:31:45.733014Z  INFO victory_hle::modules::dstorage: dstorage: queue source=0 capacity=4159 priority=2 name="fiDeviceDirectStorage" unknown=1 iid="3c02cb0c-c050-4195-99a1-a1ce94ba33c5"
+2026-11-28T07:31:45.733229Z  INFO victory_hle::modules::dstorage: dstorage: status array capacity=1 name="fiDeviceDirectStorage" iid="cd66d752-2786-44f7-9070-e2a6fdad3f1b"
+2026-11-28T07:31:45.733450Z  INFO victory_hle::modules::dstorage: dstorage: queue source=0 capacity=4159 priority=2 name="fiDeviceDirectStorage" unknown=1 iid="3c02cb0c-c050-4195-99a1-a1ce94ba33c5"
+2026-11-28T07:31:45.733665Z  INFO victory_hle::modules::dstorage: dstorage: status array capacity=1 name="fiDeviceDirectStorage" iid="cd66d752-2786-44f7-9070-e2a6fdad3f1b"
+2026-11-28T07:31:45.733886Z  INFO victory_hle::modules::dstorage: dstorage: queue source=0 capacity=4159 priority=2 name="fiDeviceDirectStorage" unknown=1 iid="3c02cb0c-c050-4195-99a1-a1ce94ba33c5"
+2026-11-28T07:31:45.734101Z  INFO victory_hle::modules::dstorage: dstorage: status array capacity=1 name="fiDeviceDirectStorage" iid="cd66d752-2786-44f7-9070-e2a6fdad3f1b"
+2026-11-28T07:31:45.734322Z  INFO victory_hle::modules::dstorage: dstorage: queue source=0 capacity=4159 priority=2 name="fiDeviceDirectStorage" unknown=1 iid="3c02cb0c-c050-4195-99a1-a1ce94ba33c5"
+2026-11-28T07:31:45.734555Z  INFO victory_hle::modules::dstorage: dstorage: status array capacity=1 name="fiDeviceDirectStorage" iid="cd66d752-2786-44f7-9070-e2a6fdad3f1b"
+2026-11-28T07:31:45.734784Z  INFO victory_hle::modules::dstorage: dstorage: queue source=0 capacity=4159 priority=2 name="fiDeviceDirectStorage" unknown=1 iid="3c02cb0c-c050-4195-99a1-a1ce94ba33c5"
+2026-11-28T07:31:45.734998Z  INFO victory_hle::modules::dstorage: dstorage: status array capacity=1 name="fiDeviceDirectStorage" iid="cd66d752-2786-44f7-9070-e2a6fdad3f1b"
+2026-11-28T07:31:45.735219Z  INFO victory_hle::modules::dstorage: dstorage: queue source=0 capacity=4159 priority=2 name="fiDeviceDirectStorage" unknown=1 iid="3c02cb0c-c050-4195-99a1-a1ce94ba33c5"
+2026-11-28T07:31:45.735435Z  INFO victory_hle::modules::dstorage: dstorage: status array capacity=1 name="fiDeviceDirectStorage" iid="cd66d752-2786-44f7-9070-e2a6fdad3f1b"
+2026-11-28T07:31:45.735658Z  INFO victory_hle::modules::dstorage: dstorage: queue source=0 capacity=4159 priority=2 name="fiDeviceDirectStorage" unknown=1 iid="3c02cb0c-c050-4195-99a1-a1ce94ba33c5"
+2026-11-28T07:31:45.735874Z  INFO victory_hle::modules::dstorage: dstorage: status array capacity=1 name="fiDeviceDirectStorage" iid="cd66d752-2786-44f7-9070-e2a6fdad3f1b"
+2026-11-28T07:31:45.736095Z  INFO victory_hle::modules::dstorage: dstorage: queue source=0 capacity=4159 priority=2 name="fiDeviceDirectStorage" unknown=1 iid="3c02cb0c-c050-4195-99a1-a1ce94ba33c5"
+2026-11-28T07:31:45.736309Z  INFO victory_hle::modules::dstorage: dstorage: status array capacity=1 name="fiDeviceDirectStorage" iid="cd66d752-2786-44f7-9070-e2a6fdad3f1b"
+2026-11-28T07:31:45.736531Z  INFO victory_hle::modules::dstorage: dstorage: queue source=0 capacity=4159 priority=2 name="fiDeviceDirectStorage" unknown=1 iid="3c02cb0c-c050-4195-99a1-a1ce94ba33c5"
+2026-11-28T07:31:45.840958Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x218 calls=3 description=Some([1b2ea192720, d04d4ab40, 1c, d04d4ab5c, 14, d49420700, 2c0, d04d4ab70, 1d8, d03fb5540, d03fb47c0, 6c3948d3f99e6117, 1b0455a0000, d04d4a6e0, 1c, d04d4ad48]) first_points_at=Some([7ff6343e2390, d00000000, 518, 1b0410f6c40, 518, 80042100368480e7, 0, 0, 0, 0, 0, 80042200368380e4, 0, 0, 0, 0])
+2026-11-28T07:31:45.841337Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x218 calls=2 description=Some([1b2ea192720, d04d4a6e0, 1c, d04d4a6fc, 14, d49420000, 180, d04d4a710, 118, d074d26e0, d074a1de0, d7e7b1a22f0c3802, 1b2ea192720, d04d4a6e0, 1c, d04d4a828]) first_points_at=Some([7ff6343e2390, b00000000, 518, 1b0410f6c40, 518, 80042100368480e7, 0, 0, 0, 0, 0, 80042200368380e4, 0, 0, 0, 0])
+2026-11-28T07:31:45.841671Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x218 calls=1 description=Some([1b2ea192720, d04d4a6e0, 1c, d04d4a828, 14, d49420200, 200, d04d4a83c, 158, d074b7880, d074cf7c0, 1a7e4b685297a20b, 1b0455a0000, d04d4a6e0, 1c, d04d4a994]) first_points_at=Some([7ff6343e2390, b00000000, 518, 1b0410f6c40, 518, 80042100368480e7, 0, 0, 0, 0, 0, 80042200368380e4, 0, 0, 0, 0])
+2026-11-28T07:31:45.841910Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x218 calls=4 description=Some([1b2ea192720, d04d4a6e0, 1c, d04d4a994, 14, d49420400, 240, d04d4a9a8, 198, d03fb4820, d074b03a0, 497efa3b2ff9e8a8, 1b2ea192720, d04d4ab40, 1c, d04d4ab5c]) first_points_at=Some([7ff6343e2390, d00000000, 518, 1b0410f6c40, 518, 80042100368480e7, 0, 0, 0, 0, 0, 80042200368380e4, 0, 0, 0, 0])
+2026-11-28T07:31:45.842143Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x218 calls=8 description=Some([1b2ea192720, d04d4ab40, 1c, d04d4afe0, 14, d49420e00, 2c0, d04d4aff4, 198, d074c1ae0, d074c5120, db440fac1266fbea, 1b2ea192720, d04d4ab40, 1c, d04d4b18c]) first_points_at=Some([7ff6343e2390, 1500000000, 518, 1b0410f6c40, 518, 80042100368480e7, 0, 0, 0, 0, 0, 80042200368380e4, 0, 0, 0, 0])
+2026-11-28T07:31:45.842379Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x218 calls=16 description=Some([1b2ea192720, d04d4ab40, 1c, d04d4bdec, 14, d49422900, 400, d04d4be00, 1d8, d03fb4d00, d074c4580, e1ff802e365a95d, 1b0455a0000, d04d4bfd8, 1c, d04d4bff4]) first_points_at=Some([7ff6343e2390, 3300000000, 518, 1b0410f6c40, 518, 80042100368480e7, 0, 0, 0, 0, 0, 80042200368380e4, 0, 0, 0, 0])
+2026-11-28T07:31:45.842612Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x218 calls=32 description=Some([1b2ea192720, d04d4ca84, 1c, d04d4d700, 14, d49425600, 400, d04d4d714, 1d8, d074b0640, d074b5a20, c2a49a564eaf608c, 1b0455a0000, d04d4bfd8, 1c, d04d4d8ec]) first_points_at=Some([7ff6343e2390, 5300000000, 518, 1b0410f6c40, 518, 80042100368480e7, 0, 0, 0, 0, 0, 80042200368380e4, 1b0421ab470, 100000008, 2d8, 1b2ea192a50])
+2026-11-28T07:31:45.842847Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x1c8 calls=1 description=Some([1b2ea1925a0, d04d4e614, 184, d04d4e798, bc, d49427300, 200, d04d4e854, d0, d49427500, 200, d04d4e924, b0, 0, 0, 0]) first_points_at=Some([7ff6343e2390, 300000000, 530, 1b0410f41c0, 530, 8004190036ac80cf, 4c425f3231443344, 435345445f444e45, 207b20, 0, 0, 90041a0036ab80cc, 3436306430373165, 3065633065336265, 6533333235633961, 3138366233626336])
+2026-11-28T07:31:45.843082Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x1c8 calls=2 description=Some([1b2ea1923f0, d04f69d48, 184, d04f69ecc, bc, d494b3400, 1c0, d04f69f88, d0, d494b3600, 180, d04f6a058, 2f0, 0, 0, 0]) first_points_at=Some([7ff6343e2390, 3500000000, 70, 1b2e33bfde0, 70, 9004100036c980d2, 1b2e34d2bb0, 1b2e34d2570, 0, 0, 0, 8004110036b480d7, 1b2ea349cb0, 100000478, 1960, 0])
+2026-11-28T07:31:45.843388Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x1c8 calls=3 description=Some([1b2ea1924b0, d057be87c, 17c, d057be9f8, bc, 0, 0, 0, 0, d4fddfa00, 140, d057beab4, 30, 0, 0, 0]) first_points_at=Some([7ff6343e2390, 300000000, 44, 1b2db2fdb30, 44, 8004140036bd80de, 0, 0, 0, 0, 0, 8804150036b880c3, 1, 1, 0, 1b2db5f0000])
+2026-11-28T07:31:45.843945Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x1c8 calls=4 description=Some([1b2ea1923f0, d04f6a348, 184, d04f6a4cc, bc, d494b3800, 300, d04f6a588, d0, d494b3b00, 140, d04f6a658, 2f0, 0, 0, 0]) first_points_at=Some([7ff6343e2390, 4a00000000, 70, 1b2e33bfde0, 70, 9004100036c980d2, 1b2e34d2bb0, 1b2e34d2570, 0, 0, 0, 8004110036b480d7, 1b2ea349cb0, 100000478, 1960, 0])
+2026-11-28T07:31:45.844212Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x1c8 calls=8 description=Some([1b2ea1923f0, d055dbdcc, 184, d055dbf50, bc, d494afc00, 180, d04f66888, 70, d494afe00, 140, d04f668f8, 30, 0, 0, 0]) first_points_at=Some([7ff6343e2390, 4a00000000, 70, 1b2e33bfde0, 70, 9004100036c980d2, 1b2e34d2bb0, 1b2e34d2570, 0, 0, 0, 8004110036b480d7, 1b2ea349cb0, 100000478, 1960, 0])
+2026-11-28T07:31:45.844450Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x1c8 calls=16 description=Some([1b2ea1923f0, d0554fa0c, 184, d0554ffcc, bc, d4eff1600, 140, d05550088, 90, d4eff1400, 140, d0554fcdc, 2f0, 0, 0, 0]) first_points_at=Some([7ff6343e2390, 8400000000, 70, 1b2e33bfde0, 70, 9004100036c980d2, 1b2e34d2bb0, 1b2e34d2570, 0, 0, 0, 8004110036b480d7, 1b2ea349cb0, 100000478, 1960, 0])
+2026-11-28T07:31:45.844682Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x1c8 calls=32 description=Some([1b2ea1923f0, d04f68120, 184, d04f682a4, bc, d494b2300, 1c0, d04f68360, 90, d494b2100, 200, d04f68070, b0, 0, 0, 0]) first_points_at=Some([7ff6343e2390, ac00000000, 70, 1b2e33bfde0, 70, 9004100036c980d2, 1b2e34d2bb0, 1b2e34d2570, 0, 0, 0, 8004110036b480d7, 1b2ea349cb0, 100000478, 1960, 0])
+2026-11-28T07:31:45.844937Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x1c8 calls=64 description=Some([1b2ea192630, d04ebe884, 184, d04ebea08, 78, d49427700, 180, d04d4ebd0, b0, d49427900, 1c0, d04d4ec80, 70, 0, 0, 0]) first_points_at=Some([7ff6343e2390, b00000000, a0, 1b2d8ecb450, a0, 80041c00369580f6, 1b2db598760, 100000018, 18, 1b2ea192150, 0, 80041d00369080fb, 7ffb39ad7de8, 4353450100000000, a0, 1b2d8eca320])
+2026-11-28T07:31:45.845170Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x1c8 calls=128 description=Some([1b2ea192630, d04ebf6a8, 184, d04ebf82c, 78, d49428500, 1c0, d04d4fec4, f0, d49428100, 1c0, d04d4f7b0, 70, 0, 0, 0]) first_points_at=Some([7ff6343e2390, 1200000000, a0, 1b2d8ecb450, a0, 80041c00369580f6, 1b2db598760, 100000018, 18, 1b2ea192150, 0, 80041d00369080fb, 7ffb39ad7de8, 4353450100000000, a0, 1b2d8eca320])
+2026-11-28T07:31:45.845402Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x1c8 calls=256 description=Some([1b2ea192630, d04e54d44, 18c, d04e54ed0, 98, d4942ad00, 240, d04d5381c, 130, d4942b000, 200, d04d52388, 70, 0, 0, 0]) first_points_at=Some([7ff6343e2390, 1800000000, a0, 1b2d8ecb450, a0, 80041c00369580f6, 1b2db598760, 100000018, 18, 1b2ea192150, 0, 80041d00369080fb, 7ffb39ad7de8, 4353450100000000, a0, 1b2d8eca320])
+2026-11-28T07:31:45.845633Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x1c8 calls=512 description=Some([1b2ea192630, d04ec294c, 18c, d04ec3670, 98, d4942cc00, 200, d04d55484, f0, d4942ce00, 240, d04d55574, 70, 0, 0, 0]) first_points_at=Some([7ff6343e2390, 3500000000, a0, 1b2d8ecb450, a0, 80041c00369580f6, 1b2db598760, 100000018, 18, 1b2ea192150, 0, 80041d00369080fb, 7ffb39ad7de8, 4353450100000000, a0, 1b2d8eca320])
+2026-11-28T07:31:45.845867Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x1c8 calls=1024 description=Some([1b2ea192630, d04f2e3a4, 184, d04f34ee0, 98, d49433300, 200, d04d5aac8, f0, d49432d00, 200, d04d59d34, 70, 0, 0, 0]) first_points_at=Some([7ff6343e2390, 6700000000, a0, 1b2d8ecb450, a0, 80041c00369580f6, 1b2db598760, 100000018, 18, 1b2ea192150, 0, 80041d00369080fb, 7ffb39ad7de8, 4353450100000000, a0, 1b2d8eca320])
+2026-11-28T07:31:45.846097Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x1c8 calls=2048 description=Some([1b2ea192630, d04ece524, 18c, d04ece6b0, 98, d4943f500, 200, d04d647e8, f0, d4943f700, 2c0, d04d648d8, 70, 0, 0, 0]) first_points_at=Some([7ff6343e2390, 12100000000, a0, 1b2d8ecb450, a0, 80041c00369580f6, 1b2db598760, 100000018, 18, 1b2ea192150, 0, 80041d00369080fb, 7ffb39ad7de8, 4353450100000000, a0, 1b2d8eca320])
+2026-11-28T07:31:45.846700Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x1c8 calls=4096 description=Some([1b2ea192630, d04e5c7ac, 18c, d04e7b034, bc, d4947a600, 200, d04d8efa4, b0, d49479e00, 240, d04d8eae4, 70, 0, 0, 0]) first_points_at=Some([7ff6343e2390, 36300000000, a0, 1b2d8ecb450, a0, 80041c00369580f6, 1b2db598760, 100000018, 18, 1b2ea192150, 0, 80041d00369080fb, 7ffb39ad7de8, 4353450100000000, a0, 1b2d8eca320])
+2026-11-28T07:31:45.847561Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x1c8 calls=8192 description=Some([1b2ea192630, d04df3034, 18c, d04e493f4, 98, d49493700, 400, d04d9ee5c, 1b0, d49486200, 2c0, d04d96430, 70, 0, 0, 0]) first_points_at=Some([7ff6343e2390, 4f000000000, a0, 1b2d8ecb450, a0, 80041c00369580f6, 1b2db598760, 100000018, 18, 1b2ea192150, 0, 80041d00369080fb, 7ffb39ad7de8, 4353450100000000, a0, 1b2d8eca320])
+2026-11-28T07:31:45.848177Z  INFO victory_gpu::host: submissions are sent to the card without a wait for each (VICTORY_LATE_WAIT=1) most=256 writes=true
+2026-11-28T07:31:45.848677Z  INFO victory_gpu::host: what shaders wrote is copied back by a thread of its own, beside the submitting thread (VICTORY_RELAY=1) exact=true
+2026-11-28T07:31:45.849030Z  INFO victory_hle::modules::display: HDR mode: disabled (SDR presentation) preference=0
+2026-11-28T07:31:45.849374Z  INFO victory_gpu::list: a list waits for a memory value address=0xdd2b00000 comparison=7 reference=1 wide=true met=true
+2026-11-28T07:31:45.849961Z  INFO victory_gpu::frame: frame interval interval=1ms title=33.333ms period=3 flags=0
+2026-11-28T07:31:45.850282Z  INFO victory_gpu::list: a list is cut at a wait for a memory value parts=2
+2026-11-28T07:31:45.850630Z  INFO victory_gpu::queue: frame presented (since the last line: draws and dispatches, and those run on the host) frame=1 draws=0 drawn=0 dispatches=0 dispatched=0
+2026-11-28T07:31:45.880846Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 1 times, 9.3 ms, the longest 9.3 ms
+2026-11-28T07:31:45.881512Z  INFO victory_hle::modules::xmem: title memory asked for as protection 0x2004, kind 0x203000, flags 0x283: 1 times, 8 MB, last 0xe1c800000+0x8c0000
+2026-11-28T07:31:45.882305Z  INFO victory_gpu::host: video memory as the system counts it, right before the swap chain is made: the card's own: budget 15227 MB, in use 52 MB, 7741 MB could still be reserved, 0 MB reserved; the PC's shared with the card: budget 15457 MB, in use 211 MB, 7856 MB could still be reserved, 0 MB reserved (the layer reserves none)
+2026-11-28T07:31:45.882589Z  INFO victory_gpu::host: swap chain: frames shown as soon as presented (VICTORY_TEARING=0: at the next refresh) tearing=true
+2026-11-28T07:31:45.889101Z  INFO victory_gpu::host: presenting to a window width=2560 height=1440 format=28
+2026-11-28T07:31:45.889415Z  INFO victory_gpu::host: video memory as the system counts it, right after the swap chain is made: the card's own: budget 15227 MB, in use 83 MB, 7741 MB could still be reserved, 0 MB reserved; the PC's shared with the card: budget 15457 MB, in use 211 MB, 7856 MB could still be reserved, 0 MB reserved (the layer reserves none)
+2026-11-28T07:31:45.913121Z  INFO victory_gpu::pipeline: shader translated stage="vertex" hash=67e814f3c3be6dac user_data=1 samplers=0
+2026-11-28T07:31:45.913404Z  INFO victory_gpu::pipeline: shader translated stage="vertex" hash=6719e1bc1f82443a user_data=1 samplers=0
+2026-11-28T07:31:45.914034Z  INFO victory_gpu::pipeline: shader translated stage="vertex" hash=0f2cf142e14e1892 user_data=1 samplers=0
+2026-11-28T07:31:45.914301Z  INFO victory_gpu::pipeline: shader translated stage="pixel" hash=46447d58f4954cd1 user_data=2 samplers=0
+2026-11-28T07:31:45.915359Z  INFO victory_gpu::pipeline: shader translated stage="pixel" hash=a1f23b1756077215 user_data=2 samplers=0
+2026-11-28T07:31:45.915599Z  INFO victory_gpu::pipeline: shader translated stage="pixel" hash=ef39b3d17eb0a1ec user_data=2 samplers=0
+2026-11-28T07:31:45.916611Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[vertex 67e814f3c3be6dac, pixel 46447d58f4954cd1]
+2026-11-28T07:31:45.916833Z  INFO victory_gpu::pipeline: shader translated stage="vertex" hash=571fe570756bc393 user_data=1 samplers=0
+2026-11-28T07:31:45.917931Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[vertex 6719e1bc1f82443a, pixel a1f23b1756077215]
+2026-11-28T07:31:45.918182Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[vertex 0f2cf142e14e1892, pixel ef39b3d17eb0a1ec]
+2026-11-28T07:31:45.919217Z  INFO victory_gpu::pipeline: shader translated stage="pixel" hash=02c6cf86ca283ce1 user_data=0 samplers=0
+2026-11-28T07:31:45.919681Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[vertex 571fe570756bc393, pixel 02c6cf86ca283ce1]
+2026-11-28T07:31:45.928840Z  INFO victory_gpu::pipeline: shader translated stage="vertex" hash=d166c341988178de user_data=1 samplers=0
+2026-11-28T07:31:45.929505Z  INFO victory_gpu::pipeline: shader translated stage="pixel" hash=e370f602fa0db9b2 user_data=0 samplers=0
+2026-11-28T07:31:45.929855Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[vertex d166c341988178de, pixel e370f602fa0db9b2]
+2026-11-28T07:31:45.934796Z  INFO victory_gpu::pipeline: shader translated stage="vertex" hash=b736c8ce7e508394 user_data=1 samplers=0
+2026-11-28T07:31:45.935051Z  INFO victory_gpu::pipeline: shader translated stage="pixel" hash=59488c88b69f7bc5 user_data=2 samplers=0
+2026-11-28T07:31:45.936186Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[vertex b736c8ce7e508394, pixel 59488c88b69f7bc5]
+2026-11-28T07:31:45.948722Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[vertex 6719e1bc1f82443a, pixel a1f23b1756077215]
+2026-11-28T07:31:45.949272Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[vertex 571fe570756bc393, pixel 02c6cf86ca283ce1]
+2026-11-28T07:31:45.960649Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[vertex dfafaf385b2f94e8, pixel 06295fb1d1aefb78]
+2026-11-28T07:31:46.068503Z  INFO victory_gpu::list: a list waits for a memory value address=0xdd2b00000 comparison=7 reference=1 wide=true met=true
+2026-11-28T07:31:46.069089Z  INFO victory_gpu::list: a list is cut at a wait for a memory value parts=2
+2026-11-28T07:31:46.069415Z  INFO victory_gpu::pipeline: shader translated stage="vertex" hash=0602c2384acbb3b2 user_data=1 samplers=0
+2026-11-28T07:31:46.070305Z  INFO victory_gpu::pipeline: shader translated stage="vertex" hash=58d926085fca4999 user_data=0 samplers=0
+2026-11-28T07:31:46.070549Z  INFO victory_hle::modules::display: HDR mode: disabled (SDR presentation) preference=0
+2026-11-28T07:31:46.071583Z  INFO victory_gpu::pipeline: shader translated stage="pixel" hash=a78d088fa55aa495 user_data=1 samplers=1
+2026-11-28T07:31:46.071875Z  INFO victory_gpu::pipeline: first bind pipeline=0x1b2db65ea90 frame=2 stage="vertex" size=992 hash=dfafaf385b2f94e8
+2026-11-28T07:31:46.072906Z  INFO victory_gpu::pipeline: shader translated stage="pixel" hash=edc1cad8ffb79bc9 user_data=1 samplers=0
+2026-11-28T07:31:46.073181Z  INFO victory_gpu::frame: frame interval interval=1ms title=33.333ms period=3 flags=0
+2026-11-28T07:31:46.074207Z  INFO victory_gpu::pipeline: first bind pipeline=0x1b2db65ea90 frame=2 stage="pixel" size=964 hash=06295fb1d1aefb78
+2026-11-28T07:31:46.074446Z  INFO victory_gpu::list: a list waits for a memory value address=0xdd2b00000 comparison=7 reference=1 wide=true met=true
+2026-11-28T07:31:46.075518Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[vertex 0602c2384acbb3b2, pixel a78d088fa55aa495]
+2026-11-28T07:31:46.075751Z  INFO victory_gpu::queue: frame presented (since the last line: draws and dispatches, and those run on the host) frame=2 draws=0 drawn=0 dispatches=0 dispatched=0
+2026-11-28T07:31:46.076878Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[vertex 58d926085fca4999, pixel edc1cad8ffb79bc9]
+2026-11-28T07:31:46.077244Z  INFO victory_gpu::list: a list is cut at a wait for a memory value parts=2
+2026-11-28T07:31:46.077977Z  INFO victory_gpu::host: host depth bounds support supported=true
+2026-11-28T07:31:46.078286Z  INFO victory_gpu::pipeline: shader translated stage="vertex" hash=f7f331c8c5b3a0d8 user_data=1 samplers=0
+2026-11-28T07:31:46.079291Z  INFO victory_gpu::pipeline: shader translated stage="vertex" hash=80cb958cde505e15 user_data=1 samplers=0
+2026-11-28T07:31:46.079572Z  WARN victory_gpu::descriptor::host: host view heap capped at 1000000; views past it read a null slot count=1245184
+2026-11-28T07:31:46.080603Z  INFO victory_gpu::pipeline: shader translated stage="pixel" hash=3bfe730f7e24ee1a user_data=1 samplers=1
+2026-11-28T07:31:46.080869Z  INFO victory_gpu::pipeline: shader translated stage="pixel" hash=f9bf13c6c099ccec user_data=1 samplers=1
+2026-11-28T07:31:46.084723Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[vertex 80cb958cde505e15, pixel f9bf13c6c099ccec]
+2026-11-28T07:31:46.085280Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[vertex f7f331c8c5b3a0d8, pixel 3bfe730f7e24ee1a]
+2026-11-28T07:31:46.090311Z  INFO victory_gpu::shadow: card buffer limits vram_budget_mb=15227 card_buffers_min_kb=64 card_buffers_max_mb=2048
+2026-11-28T07:31:46.110644Z  INFO victory_hle::modules::audio: first coprocessor command of this kind command=2
+2026-11-28T07:31:46.110934Z  INFO victory_hle::modules::apu: audio decoder connected streams=256 memory=1064960 options=1
+2026-11-28T07:31:46.111368Z  INFO victory_hle::modules::dsp: audio DSP connected base_length=393216 ir_seconds=30 max_streams=128 max_channels=1
+2026-11-28T07:31:46.115460Z  INFO victory_gpu::texture::ahead: textures uploaded ahead of the lists (VICTORY_UPLOAD_AHEAD=1), since the start: 1, 0 MB, 7.9 ms from the asking until they were there, the longest 8; 0 turned down, 0 waited for by lists
+2026-11-28T07:31:46.115753Z  INFO victory_gpu::descriptor::host: slots shown after their texture's upload (VICTORY_SHOW_AFTER=1), since the start: 1, 0.00 frames after they were asked for, the longest 0; the neutral texture meanwhile in 1; 0 not shown any more by then
+2026-11-28T07:31:46.121637Z  INFO victory_gpu::shadow: a buffer's host copy is in the card's memory start=0x5e40000 len=182452224
+2026-11-28T07:31:46.121920Z  INFO victory_gpu::shadow: large buffer copied to the host start=0x5e40000 len=182452224
+2026-11-28T07:31:46.122976Z  INFO victory_gpu::pipeline: first bind pipeline=0x1b0d3478100 frame=3 stage="vertex" size=1100 hash=58d926085fca4999
+2026-11-28T07:31:46.123254Z  INFO victory_gpu::pipeline: first bind pipeline=0x1b0d3478100 frame=3 stage="pixel" size=1180 hash=edc1cad8ffb79bc9
+2026-11-28T07:31:46.131977Z  INFO victory_gpu::pipeline: first bind pipeline=0x1b2f214afe0 frame=3 stage="vertex" size=1712 hash=0602c2384acbb3b2
+2026-11-28T07:31:46.133260Z  INFO victory_gpu::pipeline: first bind pipeline=0x1b2f214afe0 frame=3 stage="pixel" size=1588 hash=a78d088fa55aa495
+2026-11-28T07:31:46.169222Z  INFO victory_gpu::list: a list waits for a memory value address=0xdd2b00000 comparison=7 reference=1 wide=true met=true
+2026-11-28T07:31:46.169806Z  INFO victory_gpu::list: a list is cut at a wait for a memory value parts=2
+2026-11-28T07:31:46.172931Z  INFO victory_gpu::queue: frame presented (since the last line: draws and dispatches, and those run on the host) frame=4 draws=4 drawn=4 dispatches=0 dispatched=0
+2026-11-28T07:31:46.173202Z  INFO victory_gpu::list: a list waits for a memory value address=0xdd2b00000 comparison=7 reference=1 wide=true met=true
+2026-11-28T07:31:46.173822Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 200 times, 16.9 ms, the longest 9.3 ms
+2026-11-28T07:31:46.174161Z  INFO victory_gpu::texture: a view placed in the memory of a texture the host writes, in another format: read from that texture by a copy on the host view=0x1b2eac4b440 texture=0x1b2ea86fc50 width=853 height=480 parts=1 written_as=42 read_as=67
+2026-11-28T07:31:46.175159Z  INFO victory_gpu::texture: a view placed in the memory of a texture the host writes, in another format: read from that texture by a copy on the host view=0x1b2eac4b8f0 texture=0x1b2ea86f890 width=853 height=480 parts=1 written_as=42 read_as=67
+2026-11-28T07:31:46.176997Z  INFO victory_gpu::list: a list waits for a memory value address=0xdd2b00000 comparison=7 reference=1 wide=true met=true
+2026-11-28T07:31:46.179725Z  INFO victory_gpu::list: a list waits for a memory value address=0xdd2b00000 comparison=7 reference=1 wide=true met=true
+2026-11-28T07:31:46.181024Z  INFO victory_gpu::list: a list waits for a memory value address=0xdd2b00000 comparison=7 reference=1 wide=true met=true
+2026-11-28T07:31:46.182078Z  INFO victory_gpu::queue: frame presented (since the last line: draws and dispatches, and those run on the host) frame=8 draws=12 drawn=12 dispatches=0 dispatched=0
+2026-11-28T07:31:46.184430Z  INFO victory_gpu::list: a list waits for a memory value address=0xdd2b00000 comparison=7 reference=1 wide=true met=true
+2026-11-28T07:31:46.196768Z  INFO victory_gpu::list: a list waits for a memory value address=0xdd2b00000 comparison=7 reference=1 wide=true met=true
+2026-11-28T07:31:46.197075Z  INFO victory_gpu::list: a list waits for a memory value address=0xdd2b00000 comparison=7 reference=1 wide=true met=true
+2026-11-28T07:31:46.197740Z  INFO victory_gpu::list: a list waits for a memory value address=0xdd2b00000 comparison=7 reference=1 wide=true met=true
+2026-11-28T07:31:46.208928Z  INFO victory_gpu::queue: frame presented (since the last line: draws and dispatches, and those run on the host) frame=16 draws=27 drawn=27 dispatches=0 dispatched=0
+2026-11-28T07:31:46.215060Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 400 times, 27.4 ms, the longest 9.3 ms
+2026-11-28T07:31:46.258096Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 600 times, 34.4 ms, the longest 9.3 ms
+2026-11-28T07:31:46.263454Z  INFO victory_gpu::queue: frame presented (since the last line: draws and dispatches, and those run on the host) frame=32 draws=48 drawn=48 dispatches=0 dispatched=0
+2026-11-28T07:31:46.267866Z  INFO victory_hle::modules::gameinput: input device callback kind=0x10 enumeration=2 devices=1
+2026-11-28T07:31:46.284591Z  INFO victory_hle::modules::audio: audio memory for the title from our allocator mb=401 at=0x1b4b8760800
+2026-11-28T07:31:46.287325Z  INFO victory_hle::modules::net: network name lookup blocked destination=WIN-3C68S3QU154
+2026-11-28T07:31:46.288746Z  INFO victory_hle::modules::kernel: loaded as a pseudo module dll="xgameruntime.dll"
+2026-11-28T07:31:46.289066Z  INFO victory_hle::modules::xgameruntime: InitializeApiImplEx2 version=109083579393810 build=112098646431794 flags=3 options=0x0
+2026-11-28T07:31:46.296470Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 800 times, 41.8 ms, the longest 9.3 ms
+2026-11-28T07:31:46.327790Z  INFO victory_gpu::host: new memory waited for (VICTORY_WAIT_RESIDENT=0: not), since the start: 1000 times, 118.6 ms, the longest 11.7 ms
+2026-11-28T07:31:46.330189Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x218 calls=64 description=Some([1b33209b750, d04f6d1a0, 1c, d04f6d1bc, 14, d494c2c00, 17c0, d04f6d1d0, 258, d074a1300, d03fb7c40, 49372b8543c5cac1, 1b0455a0000, d04f6d428, 1c, d04f6d444]) first_points_at=Some([7ff6343e2390, 1f00000000, 1db0, 1b33213f020, 1db0, e, e01, e, e02, e, e03, 5143217d5b18fa, 1b2f69fefa0, 1b2ed1ebe10, e05, e])
+2026-11-28T07:31:46.330555Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 1000 times, 48.8 ms, the longest 9.3 ms
+2026-11-28T07:31:46.331770Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x218 calls=128 description=Some([1b33209b600, d04f760c0, 1c, d04f79400, 14, d49548100, 3580, d04f79414, 298, d03fb7700, d03fb7640, b064ec8ef4182f67, 1b0455a0000, d04f78ce0, 1c, d04f796ac]) first_points_at=Some([7ff6343e2390, 5500000000, 1808, 1b2ec650b40, 1808, 88000c00275f89f1, 7ff6343e2390, b00000000, 1d80, 1b33213b8f0, 1d80, 88000d00275c89f6, 7ff6343e2390, 700000000, 18e0, 1b332185d40])
+2026-11-28T07:31:46.334909Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x218 calls=256 description=Some([1b2ea192720, d04f98f50, 1c, d04f9963c, 14, d4967ee00, 2a00, d04f99650, 138, d0749e7a0, d074cfd60, 2f6108975704f1c6, 1b0455a0000, d04f99788, 1c, d04f997a4]) first_points_at=Some([7ff6343e2390, d500000000, 518, 1b0410f6c40, 518, 90042100368480e7, 7ffb926852e0, 1b2f06fbff0, 2000000002, 2, 0, 88042200368380e4, 1b049cca830, 1b049cca830, 48a28deeb36a6574, b723612457af5588])
+2026-11-28T07:31:46.340917Z  INFO victory_gpu::pipeline: shader translated stage="compute" hash=369cbe906ea72764 user_data=1 samplers=0
+2026-11-28T07:31:46.341440Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[compute 369cbe906ea72764]
+2026-11-28T07:31:46.343561Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x218 calls=512 description=Some([1b2f6d219a0, d04ff459c, 1c, d04ff521c, 14, d49a7db00, 5140, d04ff5230, 438, d074a49a0, d074a46a0, 375b5c7efac44e5f, 1b0455a0000, d04ff5668, 1c, d04ff5684]) first_points_at=Some([7ff6343e2390, 2300000000, 118c, 1b2eac03c90, 118c, 8000c5003967330f, 0, 0, 0, 0, 0, 8000c600395a330c, 0, 0, 0, 0])
+2026-11-28T07:31:46.360939Z  INFO victory_gpu::pipeline: shader translated stage="compute" hash=ebe4e53f031f5249 user_data=2 samplers=4
+2026-11-28T07:31:46.362518Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[compute ebe4e53f031f5249]
+2026-11-28T07:31:46.364154Z  INFO victory_gpu::pipeline: shader translated stage="compute" hash=e4a7e088c7780ce8 user_data=1 samplers=0
+2026-11-28T07:31:46.364660Z  INFO victory_gpu::pipeline: shader translated stage="compute" hash=970c4fbb3b017c0e user_data=3 samplers=0
+2026-11-28T07:31:46.364944Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[compute e4a7e088c7780ce8]
+2026-11-28T07:31:46.366873Z  INFO victory_gpu::pipeline: shader translated stage="compute" hash=068c90badc86f1fd user_data=2 samplers=0
+2026-11-28T07:31:46.367230Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[compute 970c4fbb3b017c0e]
+2026-11-28T07:31:46.367711Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[compute 068c90badc86f1fd]
+2026-11-28T07:31:46.372375Z  INFO victory_gpu::queue: frame presented (since the last line: draws and dispatches, and those run on the host) frame=64 draws=94 drawn=94 dispatches=0 dispatched=0
+2026-11-28T07:31:46.372685Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 1200 times, 58.4 ms, the longest 9.3 ms
+2026-11-28T07:31:46.383497Z  INFO victory_gpu::pipeline: shader translated stage="compute" hash=a133bf0a24aff410 user_data=1 samplers=0
+2026-11-28T07:31:46.383807Z  INFO victory_gpu::pipeline: shader translated stage="compute" hash=4c0ac499ad613809 user_data=1 samplers=0
+2026-11-28T07:31:46.385688Z  INFO victory_gpu::pipeline: shader translated stage="compute" hash=052a2316a03b9ba1 user_data=1 samplers=0
+2026-11-28T07:31:46.387002Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[compute a133bf0a24aff410]
+2026-11-28T07:31:46.387300Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[compute 4c0ac499ad613809]
+2026-11-28T07:31:46.388480Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x218 calls=1024 description=Some([1b33209b660, d04f711b4, 1c, d051430f8, 14, d4b08c700, 17600, d0514310c, 16d8, d074d6560, d074c1f00, f5e0adc802835485, 1b0455a0000, d04f73084, 1c, d051447e4]) first_points_at=Some([7ff6343e2390, 28100000000, 18e0, 1b332185d40, 18e0, 88000e00275989fb, 7ff6343e2390, 900000000, 1e48, 1b3321d8ab0, 1e48, 88000f00274689f8, 7ff6343e2390, 300000000, 44, 1b2f6be5de0])
+2026-11-28T07:31:46.388764Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[compute 052a2316a03b9ba1]
+2026-11-28T07:31:46.412466Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 1400 times, 65.7 ms, the longest 9.3 ms
+2026-11-28T07:31:46.446031Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 1600 times, 72.5 ms, the longest 9.3 ms
+2026-11-28T07:31:46.451545Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\ui\\ttdb_ui.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.452362Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\graphics\\ttdb_graphics.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.453041Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\weapons\\ttdb_weapons.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.453916Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\weapons\\weapon_liveries.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.458271Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\vehicles\\ttdb_vehicles_loose_0_1.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.459230Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\vehicles\\ttdb_vehicles_loose_1_1.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.460008Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\vehicles\\ttdb_vehicles.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.460716Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\peds\\peds_loose.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.461546Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\peds\\ttdb_peds_0_3.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.462329Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\peds\\ttdb_peds_1_3.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.463185Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\peds\\ttdb_peds_2_3.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.464075Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\peds\\ttdb_peds_3_3.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.465463Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\peds\\decorations_0_3.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.466086Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\peds\\decorations_1_3.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.466667Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\peds\\decorations_2_3.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.467488Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\peds\\decorations_3_3.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.468151Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\terrain\\ttdb_terrain_image_based_0_1.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.468832Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\terrain\\ttdb_terrain_image_based_1_1.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.469584Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\terrain\\ttdb_terrain_0_7.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.480789Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\terrain\\ttdb_terrain_1_7.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.481269Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x218 calls=2048 description=Some([1b33209b660, d04f711b4, 1c, d05449468, 14, d4e1cfb00, 1f9c0, d0544947c, 1798, d074c7e80, d074c7d60, c6a0f3729124f10a, 1b0455a0000, d04f73084, 1c, d0544ac14]) first_points_at=Some([7ff6343e2390, 6d900000000, 18e0, 1b332185d40, 18e0, 88000e00275989fb, 7ff6343e2390, 900000000, 1e48, 1b3321d8ab0, 1e48, 88000f00274689f8, 7ff6343e2390, 300000000, 44, 1b2f6be5de0])
+2026-11-28T07:31:46.482817Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\terrain\\ttdb_terrain_2_7.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.483696Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 1800 times, 80.0 ms, the longest 9.3 ms
+2026-11-28T07:31:46.484377Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\terrain\\ttdb_terrain_3_7.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.485371Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\terrain\\ttdb_terrain_4_7.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.486246Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\terrain\\ttdb_terrain_5_7.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.487271Z  INFO victory_gpu::pipeline: shader translated stage="compute" hash=2cc4c197ee29e291 user_data=3 samplers=1
+2026-11-28T07:31:46.487608Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\terrain\\ttdb_terrain_6_7.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.488368Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[compute 2cc4c197ee29e291]
+2026-11-28T07:31:46.488680Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\terrain\\ttdb_terrain_7_7.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.489997Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\maps\\ttdb_maps_0_7.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.491275Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\maps\\ttdb_maps_1_7.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.492460Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\maps\\ttdb_maps_2_7.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.493731Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\maps\\ttdb_maps_3_7.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.494973Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\maps\\ttdb_maps_4_7.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.496148Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\maps\\ttdb_maps_5_7.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.497467Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\maps\\ttdb_maps_6_7.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.499192Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\maps\\ttdb_maps_7_7.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.500746Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\interiors\\ttdb_interiors_0_3.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.501626Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\interiors\\ttdb_interiors_1_3.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.516321Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\interiors\\ttdb_interiors_2_3.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.517229Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\interiors\\ttdb_interiors_3_3.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.518090Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\props\\ttdb_props_0_3.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.519131Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\props\\ttdb_props_1_3.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.520041Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\props\\ttdb_props_2_3.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.520418Z  INFO victory_gpu::host: new memory waited for (VICTORY_WAIT_RESIDENT=0: not), since the start: 2000 times, 203.1 ms, the longest 11.7 ms
+2026-11-28T07:31:46.521280Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\props\\ttdb_props_3_3.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.522606Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\lighting\\lighting.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.523043Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 2000 times, 87.6 ms, the longest 9.3 ms
+2026-11-28T07:31:46.524088Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\ui\\platform.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.524572Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\vfx\\ttdb_vfx.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.525426Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\.\\data\\ttdb\\props\\octa_imposters.ttpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.541203Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\pack\\core_bvh4\\core_bvh4.rpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.556433Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 2200 times, 94.8 ms, the longest 9.3 ms
+2026-11-28T07:31:46.589645Z  INFO victory_gpu::queue: frame presented (since the last line: draws and dispatches, and those run on the host) frame=128 draws=194 drawn=194 dispatches=0 dispatched=0
+2026-11-28T07:31:46.592899Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 2400 times, 103.2 ms, the longest 9.3 ms
+2026-11-28T07:31:46.607685Z  WARN victory_gpu::device: a pipeline creation method that is not implemented: the title goes without this pipeline slot=0x1c8 calls=16384 description=Some([1b2f610f630, d066a37e0, 200, d066a39e0, 50, d55a40500, 4a40, d065e8c24, 5b0, 0, 0, 0, 0, d55a45000, d80, d065e91d4]) first_points_at=Some([7ff6343e2390, 1daf00000000, 165c, 1b4d91f15b0, 165c, 8002a60033371df6, 1b2e36ef8c0, 1000002a4, 116c000013a4, 0, 127c, 8002a70033321dfb, 7ffb39ad7de8, 100000000, 1674, 1b4d93f6640])
+2026-11-28T07:31:46.624431Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 2600 times, 110.1 ms, the longest 9.3 ms
+2026-11-28T07:31:46.624940Z  INFO victory_hle::modules::dstorage: dstorage: file opened path="G:\\pack\\core_licenses\\core_licenses_data.rpf" iid="43704f9f-27c6-4a9f-8815-d16527894df4"
+2026-11-28T07:31:46.634733Z  INFO victory_hle::modules::xuser: XUserAddAsync: the offline local user options=1
+2026-11-28T07:31:46.635052Z  INFO victory_hle::modules::xmem: title memory asked for as protection 0x4, kind 0x203000, flags 0x181: 2 times, 33 MB, last 0xe1d0c0000+0xd00000
+2026-11-28T07:31:46.657809Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 2800 times, 117.0 ms, the longest 9.3 ms
+2026-11-28T07:31:46.688332Z  INFO victory_gpu::host: new memory waited for (VICTORY_WAIT_RESIDENT=0: not), since the start: 3000 times, 279.8 ms, the longest 11.7 ms
+2026-11-28T07:31:46.690749Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 3000 times, 123.8 ms, the longest 9.3 ms
+2026-11-28T07:31:46.727570Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 3200 times, 131.8 ms, the longest 9.3 ms
+2026-11-28T07:31:46.761786Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 3400 times, 138.5 ms, the longest 9.3 ms
+2026-11-28T07:31:46.795842Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 3600 times, 145.6 ms, the longest 9.3 ms
+2026-11-28T07:31:46.826998Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 3800 times, 151.9 ms, the longest 9.3 ms
+2026-11-28T07:31:46.858642Z  INFO victory_gpu::host: new memory waited for (VICTORY_WAIT_RESIDENT=0: not), since the start: 4000 times, 358.5 ms, the longest 11.7 ms
+2026-11-28T07:31:46.860972Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 4000 times, 158.8 ms, the longest 9.3 ms
+2026-11-28T07:31:46.890544Z  INFO victory_gpu::frame_times: frame times: 215 frames, median 3.4 ms, p95 3.6, p99 6.6, longest 279.0; 1 over 50 ms, 1 over 100 ms
+2026-11-28T07:31:46.890850Z  INFO victory_gpu::host: indirect mesh dispatches: the largest group count asked for 0 (run: at most 65535), 0 groups asked per frame; 0.00 indirect records a frame ran empty for want of their list's budget (2^27), the largest cost of one 0 (0: under 2^22)
+2026-11-28T07:31:46.891157Z  INFO victory_gpu::descriptor: raw twins of buffer views made per frame (VICTORY_RAW_VIEWS=0: none): 1, of them 0.0 that do not begin on 16 bytes (0.0 null)
+2026-11-28T07:31:46.891767Z  INFO victory_gpu::descriptor: writes of view slots per frame (VICTORY_SPANS_QUICK=1): 1 leaving the placed views' spans alone, 4 under their lock; the heaps' records in jobs of 2 pages (VICTORY_SYNC_FINE)
+2026-11-28T07:31:46.892003Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 4200 times, 165.5 ms, the longest 9.3 ms
+2026-11-28T07:31:46.893215Z  INFO victory_gpu::descriptor: the heaps' records read where they are (VICTORY_SYNC_IN_PLACE=1): 7.7 pages per frame, 0 of them not all there since the last line
+2026-11-28T07:31:46.893496Z  INFO victory_gpu::descriptor: descriptor records the title copied into its heap as bytes (VICTORY_HEAP_SYNC=0: not looked for): per frame 7.7 changed heap pages, 7785 slots looked at, 2.5 whose record was new and was mirrored, 1.3 new ones of draws' tables left to the draws, 2.8 that waited for a draw first, 0.14 ms (0.02 ms waited for); of the mirrored 1536 no views (with those of slots that show none), 1 of objects, 0 others, 0 samplers, 2 that waited and no draw came; 3.8 of the pages guarded views, 0.5 MB read; 0.09 ms asking, 0.04 reading and comparing, 0.00 making
+2026-11-28T07:31:46.894549Z  INFO victory_gpu::host: submissions sent ahead per frame: 2.0 in 0.0 settles (0.0 flights each time), 0.0 ms waiting for the card in them; settled for: a synchronous submission or present 0.0, the card had run them 0.0, a wait for a memory value 0.0, title memory changed under shader writes 0.0, title memory read 0.0 (by a buffer copy 0.0, a fill of upload memory 0.0, a texture 0.0), a step of ours 0.0, 256 lists in the air 0.0, bottom-of-pipe writes (VICTORY_LATE_WAIT_WRITES=0) 0.0, a blocking fence wait 0.0; 0.0 waits for memory values met by a flight's bottom-of-pipe write, 1.0 fence signals set behind flights
+2026-11-28T07:31:46.894826Z  INFO victory_gpu::host: of the waiting for the card in settles, per frame, by what settled: a synchronous submission or present 0.0 ms, the card had run them 0.0, a wait for a memory value 0.0, title memory changed under shader writes 0.0, title memory read 0.0, a step of ours 0.0, lists in the air 0.0, bottom-of-pipe writes 0.0, a blocking fence wait 0.0
+2026-11-28T07:31:46.895967Z  INFO victory_gpu::host: the relay per frame (VICTORY_RELAY=1): 2.0 flights landed in 2.0 landings by the thread that copies back, beside the submitting thread; that thread waited 1.3 ms for the card with nothing to land and 0.0 ms for fetches of card copies' pieces, and was 0.1 ms landing in all (the frame line's "copying back" is its time; "settles" above are waits of other threads for it)
+2026-11-28T07:31:46.896231Z  INFO victory_gpu::host: bytes of submissions' own sent up per frame (VICTORY_SEND_OWN): 0.9 MB in 2 runs, 0 words in scatters; 0.12 ms taking them out of the CPU sides
+2026-11-28T07:31:46.902057Z  INFO victory_gpu::land: landing per frame (VICTORY_LAND=1, 4 threads): which pieces to fetch 0.00 ms, then the fetches (the relay's line); looking through copies in the PC's memory 0.00 ms beside them and 0.00 ms more; merging what was fetched 0.00 ms (0.00 ms on all threads, 0 jobs), merging the others 0.00 ms (0.00 on all threads); of the threads' time 0.00 ms waiting for the title's bytes going in, 0.00 ms opening or noting guards; then ranges done with 0.00 ms, read-backs and lists 0.00, the title told 0.00, the rest 0.00
+2026-11-28T07:31:46.902714Z  INFO victory_gpu::land: landed per frame: 0 pieces, 0 with a new byte; of their 0 pages of 4 KiB 0 with a new byte (0.0 MB), 0.0 MB in blocks of 32 bytes with one, 0.00 MB put as dwords; 0 pieces through a view of ours (VICTORY_LAND_BESIDE=1), 0 through the title's; 0 pages not there; asked for twice in a landing 0.0 MB; held already by an earlier fetch 0 pieces 0.0 MB (VICTORY_LAND_SKIP=0)
+2026-11-28T07:31:46.902969Z  INFO victory_gpu::host: title buffer copies at their place in the lists, per frame (VICTORY_COPIES_IN_PLACE): 0.0 of 0.0 KB, 0.0 of them out              of what shaders wrote; 0.00 copies into textures out of what shaders wrote
+2026-11-28T07:31:46.904045Z  INFO victory_gpu::host::card_steps: steps done on the card instead of waiting for flights, per frame (VICTORY_CARD_STEPS=2): 0.00 fills, 0.00 buffer copies, 0.0 KB; 0.00 submissions refused and waited; 0.00 fills read where a copy at its place takes its bytes 
+         from (VICTORY_PLACED_READS)
+2026-11-28T07:31:46.904289Z  INFO victory_gpu::host: title bytes put in under flights' shader writes per frame (VICTORY_LATE_WAIT=2): 0 pages looked at, 0 changed runs, 0.00 MB
+2026-11-28T07:31:46.905319Z  INFO victory_gpu::list::thin: list calls translated by threads of ours per frame (VICTORY_THIN): 50 in 1.1 ms (all threads), 4.9 lists, 4.9 pieces; left in the middle 0.00
+2026-11-28T07:31:46.905572Z  INFO victory_gpu::queue::behind: submissions prepared by a thread of ours, per frame (VICTORY_ASYNC_SUBMIT): 3.0 in 1.0 presents, 2.5 in the line when one was added (at most 6); that thread worked 3.5 ms, and 0.02 ms more taking translated lists out of the line (under its lock); threads of the title waited 0.0 ms for room in the line, 3.6 ms at presents, 0.0 ms in 0.0 drains; waits not met at a present 0.00; 2.0 of the submissions were prepared together with the one before them (VICTORY_JOIN_PARTS)
+2026-11-28T07:31:46.906627Z  INFO victory_gpu::streamline: DLSS per frame: 0.00 upscalings by DLSS, 0.00 failed, 0.00 left to the title's FidelityFX (0 by DLSS so far)
+2026-11-28T07:31:46.906931Z  INFO victory_gpu::host: the card's clock per frame: nothing of ours queued 3.5 ms (the card about 24% busy by this count), 0.4 ms of that while the submitting thread was working (the card idle behind us), the rest while the title had not submitted; the submitting thread stood waiting for the card 0.0 ms
+2026-11-28T07:31:46.907970Z  INFO victory_gpu::host: preparing per frame, the submitting thread: 0.4 ms in its submissions: 0.0 asking the write watch (0.0 of them finding what to ask), 0.0 putting the title's bytes under flights' writes, 0.2 in the lists' steps (refreshes 0.1 in 2 flushes of 1, 0 of them known to copy nothing, 1 on several threads, 0.0 one at a time in 0 before shader writes; copies and fills 0.0, the refreshes before copies among them), 0.0 snapshots, 0.2 for copies in the card's memory, 0.1 sending the lists (VICTORY_LIGHT_REFRESH is on); ahead of these 0.0 waiting for the submission lock, 0.0 planning steps done on the card, 0.0 waiting for flights, 0.0 the heaps' records and what is swept; at the end 0.0 waiting for the heaps' records; after the sending 0.0 (the flight noted, landed lists reset and given back)
+2026-11-28T07:31:46.908253Z  INFO victory_gpu::host: the heaps' records begun as a submission took the lock, per frame (VICTORY_HEAP_SYNC_FIRST=1): 1.0, and 0.0 begun again after a wait for flights
+2026-11-28T07:31:46.909262Z  INFO victory_gpu::host: new host lists for the title's lists left open per frame (VICTORY_FRESH_OPEN=0: closed at once): 3.0, 0.0 resets of the title found them so and had nothing to undo, 2.98 closed after all
+2026-11-28T07:31:46.909574Z  INFO victory_gpu::heap_marks: the heaps' records asked for at the title's submit, per frame (VICTORY_HEAP_SYNC_AT_SUBMIT=1): the submitting thread waited 0.02 ms in 2.0 preparings; 2.8 rounds asked for at a submit, 1.0 preparings found theirs asked earlier, 0.0 asked it at the preparing, 1.0 had no mark; 0.0 preparings wrote a heap's memory
+2026-11-28T07:31:46.910595Z  INFO victory_gpu::host: texture refreshes that did not wait for title memory to hold still, per frame (VICTORY_TEXTURE_NO_WAIT=1): 0.1 read through the kernel, 0.0 left for the next refresh (a page was not there), 0.0 first fillings from the pages there (VICTORY_TEXTURE_FILL=0: left empty), 0.0 of them with less than was mapped (looked at again)
+2026-11-28T07:31:46.922091Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 4400 times, 171.8 ms, the longest 9.3 ms
+2026-11-28T07:31:46.953330Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 4600 times, 178.3 ms, the longest 9.3 ms
+2026-11-28T07:31:46.982928Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 4800 times, 184.6 ms, the longest 9.3 ms
+2026-11-28T07:31:47.009126Z  INFO victory_gpu::host: new memory waited for (VICTORY_WAIT_RESIDENT=0: not), since the start: 5000 times, 427.9 ms, the longest 11.7 ms
+2026-11-28T07:31:47.012273Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 5000 times, 190.6 ms, the longest 9.3 ms
+2026-11-28T07:31:47.047274Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 5200 times, 197.8 ms, the longest 9.3 ms
+2026-11-28T07:31:47.083019Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 5400 times, 205.0 ms, the longest 9.3 ms
+2026-11-28T07:31:47.122125Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 5600 times, 213.0 ms, the longest 9.3 ms
+2026-11-28T07:31:47.154627Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 5800 times, 219.3 ms, the longest 9.3 ms
+2026-11-28T07:31:47.176664Z  INFO victory_gpu::queue: frame presented (since the last line: draws and dispatches, and those run on the host) frame=256 draws=382 drawn=381 dispatches=0 dispatched=0
+2026-11-28T07:31:47.176971Z  INFO victory_gpu::queue: shaders from the cache and translated so far hits=31 misses=0
+2026-11-28T07:31:47.186901Z  INFO victory_gpu::host: new memory waited for (VICTORY_WAIT_RESIDENT=0: not), since the start: 6000 times, 508.1 ms, the longest 11.7 ms
+2026-11-28T07:31:47.190069Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 6000 times, 225.9 ms, the longest 9.3 ms
+2026-11-28T07:31:47.223168Z  INFO victory_gpu::pipeline: shader translated stage="vertex" hash=089d6271be6650ef user_data=0 samplers=0
+2026-11-28T07:31:47.223578Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 6200 times, 232.6 ms, the longest 9.3 ms
+2026-11-28T07:31:47.223926Z  INFO victory_gpu::pipeline: shader translated stage="pixel" hash=d126bcae5d5d8d26 user_data=1 samplers=1
+2026-11-28T07:31:47.224485Z  INFO victory_gpu::host: host mesh shader support mesh=true
+2026-11-28T07:31:47.224834Z  INFO victory_gpu::pipeline: shader translated stage="mesh" hash=d4111a6e6ea49d91 user_data=1 samplers=0
+2026-11-28T07:31:47.225966Z  INFO victory_gpu::pipeline: shader translated stage="pixel" hash=c0a7fe77b1862e10 user_data=1 samplers=1
+2026-11-28T07:31:47.226309Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[vertex 089d6271be6650ef, pixel d126bcae5d5d8d26]
+2026-11-28T07:31:47.227765Z  INFO victory_gpu::pipeline::host: host mesh pipeline shaders=[mesh d4111a6e6ea49d91, pixel c0a7fe77b1862e10]
+2026-11-28T07:31:47.237521Z  INFO victory_gpu::pipeline: shader translated stage="pixel" hash=b7cfd8dda91ebb6b user_data=1 samplers=1
+2026-11-28T07:31:47.237936Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[vertex 089d6271be6650ef, pixel b7cfd8dda91ebb6b]
+2026-11-28T07:31:47.247947Z  WARN victory_hle::modules::kernel: a host DLL outside the host policy: refused dll="amd_fidelityfx_upscaler_xbox.dll"
+2026-11-28T07:31:47.249533Z  INFO victory_loader::windows: image mapped base=0x7ffb84080000 preferred=0x180000000 path=D:\gta6\gta\GTA6.Xbox.v1.0.2.1-CYBERLEEK.part01\victory\cache\images/native-1440p-upscaler-quality-sdr\victory-image-f44b2f3a6ef11c20.dll
+2026-11-28T07:31:47.250268Z  INFO victory_loader::windows: imports bound hle=7 host=79 missing=0
+2026-11-28T07:31:47.251620Z  INFO victory_hle::modules::xmem: the title asks how much memory it uses asked=1 which=536870913 limit_mb=13824 used_mb=7554
+2026-11-28T07:31:47.256430Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 6400 times, 239.3 ms, the longest 9.3 ms
+2026-11-28T07:31:47.260505Z  INFO victory_hle::modules::fidelityfx: FidelityFX: the title's upscaler made at a size its shipping FSR4 accepts; DLSS upscales to the size asked asked_render=[1706, 960] asked_output=[2560, 1440] made_render=[1280, 720] made_output=[1920, 1080] code=0
+2026-11-28T07:31:47.261966Z  INFO victory_hle::modules::fidelityfx: FidelityFX: the title made its upscaler context=0x1b4ede41c90 flags=0x29 max_render=[1706, 960] max_output=[2560, 1440]
+2026-11-28T07:31:47.262256Z  INFO victory_hle::modules::fidelityfx: FidelityFX: the title asks a query of this kind (answered by its own DLL) kind=0x10004
+2026-11-28T07:31:47.263958Z  INFO victory_gpu::pipeline: shader translated stage="pixel" hash=0d1575a396dfe513 user_data=1 samplers=1
+2026-11-28T07:31:47.264717Z  INFO victory_gpu::pipeline: first bind pipeline=0x1b2ec820620 frame=283 stage="compute" size=8332 hash=052a2316a03b9ba1
+2026-11-28T07:31:47.265017Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[vertex 089d6271be6650ef, pixel 0d1575a396dfe513]
+2026-11-28T07:31:47.266144Z  INFO victory_gpu::texback: textures of these kinds that shaders write are copied back into title memory (VICTORY_TEXTURE_BACK) kinds=[(256, 256, 41), (256, 256, 16), (64, 64, 16), (128, 128, 36)]
+2026-11-28T07:31:47.269983Z  INFO victory_gpu::pipeline: shader translated stage="pixel" hash=280967ad158cee0b user_data=1 samplers=1
+2026-11-28T07:31:47.270387Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[vertex 089d6271be6650ef, pixel 280967ad158cee0b]
+2026-11-28T07:31:47.288725Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 6600 times, 246.0 ms, the longest 9.3 ms
+2026-11-28T07:31:47.303939Z  INFO victory_gpu::pipeline: shader translated stage="pixel" hash=fa455c8a3c32577b user_data=1 samplers=1
+2026-11-28T07:31:47.304399Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[vertex 089d6271be6650ef, pixel fa455c8a3c32577b]
+2026-11-28T07:31:47.320136Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 6800 times, 252.4 ms, the longest 9.3 ms
+2026-11-28T07:31:47.347891Z  INFO victory_gpu::pipeline: shader translated stage="pixel" hash=fcee612943c008e0 user_data=1 samplers=1
+2026-11-28T07:31:47.348197Z  INFO victory_gpu::host: new memory waited for (VICTORY_WAIT_RESIDENT=0: not), since the start: 7000 times, 581.8 ms, the longest 11.7 ms
+2026-11-28T07:31:47.348490Z  INFO victory_gpu::pipeline::host: host pipeline shaders=[vertex 089d6271be6650ef, pixel fcee612943c008e0]
+2026-11-28T07:31:47.351316Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 7000 times, 258.6 ms, the longest 9.3 ms
+2026-11-28T07:31:47.381796Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 7200 times, 265.0 ms, the longest 9.3 ms
+2026-11-28T07:31:47.384942Z  INFO victory_gpu::pipeline::host: host mesh pipeline shaders=[mesh d4111a6e6ea49d91, pixel c0a7fe77b1862e10]
+2026-11-28T07:31:47.399239Z  INFO victory_gpu::pipeline::host: host mesh pipeline shaders=[mesh d4111a6e6ea49d91, pixel c0a7fe77b1862e10]
+2026-11-28T07:31:47.412991Z  INFO victory_gpu::pipeline::host: host mesh pipeline shaders=[mesh d4111a6e6ea49d91, pixel c0a7fe77b1862e10]
+2026-11-28T07:31:47.413310Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 7400 times, 271.7 ms, the longest 9.3 ms
+2026-11-28T07:31:47.427056Z  INFO victory_gpu::pipeline::host: host mesh pipeline shaders=[mesh d4111a6e6ea49d91, pixel c0a7fe77b1862e10]
+2026-11-28T07:31:47.441394Z  INFO victory_gpu::pipeline::host: host mesh pipeline shaders=[mesh d4111a6e6ea49d91, pixel c0a7fe77b1862e10]
+2026-11-28T07:31:47.444326Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 7600 times, 278.3 ms, the longest 9.3 ms
+2026-11-28T07:31:47.456445Z  INFO victory_gpu::pipeline::host: host mesh pipeline shaders=[mesh d4111a6e6ea49d91, pixel c0a7fe77b1862e10]
+2026-11-28T07:31:47.475303Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 7800 times, 284.7 ms, the longest 9.3 ms
+2026-11-28T07:31:47.503732Z  INFO victory_gpu::host: new memory waited for (VICTORY_WAIT_RESIDENT=0: not), since the start: 8000 times, 653.2 ms, the longest 11.7 ms
+2026-11-28T07:31:47.506944Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 8000 times, 291.0 ms, the longest 9.3 ms
+2026-11-28T07:31:47.540153Z  INFO victory_gpu::host: new card memory waited for until it is mapped (VICTORY_WAIT_RESIDENT=0: not), since the start: 8200 times, 297.6 ms, the longest 9.3 ms
+2026-11-28T07:31:47.541201Z  INFO victory_gpu::ahead: buffers of 64 KiB made ahead (VICTORY_BUFFERS_AHEAD=4096): 4096 the CPU maps, 4096 on the card, in store 1.4 s after the first title buffer got its copy on the card; taken meanwhile 0 and 0; from now on 1024 are kept
+2026-11-28T07:31:47.729588Z  INFO victory_hle::modules::lifecycle: window closed: suspending the title constrained=1 routines=2
+2026-11-28T07:31:47.883619Z  INFO victory_gpu::resource: the host does not render to this format: a stand-in is used format=86 stand_in=28
+2026-11-28T07:31:47.883996Z  INFO victory_gpu::resource: the host does not render to this format: a stand-in is used format=115 stand_in=28
+2026-11-28T07:31:47.884350Z  INFO victory_gpu::resource: the host does not render to this format: a stand-in is used format=67 stand_in=10
+2026-11-28T07:31:47.933225Z  INFO victory_hle::modules::xmem: title memory asked for as protection 0x2004, kind 0x203000, flags 0x283: 2 times, 40 MB, last 0xe1de00000+0x2000000
+2026-11-28T07:31:48.530884Z  WARN victory_gpu::object: method not implemented object="command queue" slot=0xb8 caller="+0x24900a5"
+2026-11-28T07:31:48.531346Z  INFO victory_hle::modules::lifecycle: title suspended; ending the title
